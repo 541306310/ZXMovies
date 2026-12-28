@@ -1,0 +1,426 @@
+[
+  {
+    "title": "羊驼历险记：最后的浆果",
+    "year": "2016",
+    "genre": "喜剧",
+    "group": "动画",
+    "id": "CaminandesLlamigos",
+    "minutes": 3,
+    "streams": [
+      {
+        "name": "本地 · 540P",
+        "url": "asset:hd.mp4"
+      },
+      {
+        "name": "本地 · 270P",
+        "url": "asset:sd.mp4"
+      },
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.ogv"
+      },
+      {
+        "name": "典藏 · WEBM",
+        "url": "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.webm"
+      }
+    ]
+  },
+  {
+    "title": "春之祭",
+    "year": "2019",
+    "genre": "奇幻",
+    "group": "动画",
+    "id": "spring_blenderopenmovie",
+    "minutes": 8,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.ogv"
+      }
+    ]
+  },
+  {
+    "title": "大雄兔",
+    "year": "2008",
+    "genre": "喜剧",
+    "group": "动画",
+    "id": "BigBuckBunny1280x720Stereo",
+    "minutes": 10,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/BigBuckBunny1280x720Stereo/big_buck_bunny_720_stereo.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/BigBuckBunny1280x720Stereo/big_buck_bunny_720_stereo.ogv"
+      },
+      {
+        "name": "Mux · HLS",
+        "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+      },
+      {
+        "name": "Akamai · DASH",
+        "url": "https://dash.akamaized.net/akamai/bbb_30fps/bbb_30fps.mpd"
+      }
+    ]
+  },
+  {
+    "title": "辛特尔",
+    "year": "2010",
+    "genre": "冒险",
+    "group": "动画",
+    "id": "Sintel",
+    "minutes": 15,
+    "streams": [
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4"
+      },
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/Sintel/sintel-2048-stereo.ogv"
+      },
+      {
+        "name": "Shaka · DASH",
+        "url": "https://storage.googleapis.com/shaka-demo-assets/sintel/dash.mpd"
+      }
+    ]
+  },
+  {
+    "title": "小城之春",
+    "year": "1948",
+    "genre": "爱情",
+    "group": "华语",
+    "id": "spring_in_a_small_town",
+    "minutes": 93,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/spring_in_a_small_town/spring_in_a_small_town.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/spring_in_a_small_town/spring_in_a_small_town_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/spring_in_a_small_town/spring_in_a_small_town.ogv"
+      }
+    ]
+  },
+  {
+    "title": "马路天使",
+    "year": "1937",
+    "genre": "剧情",
+    "group": "华语",
+    "id": "street_angel",
+    "minutes": 90,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/street_angel/street_angel.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/street_angel/street_angel_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/street_angel/street_angel.ogv"
+      }
+    ]
+  },
+  {
+    "title": "神女",
+    "year": "1934",
+    "genre": "剧情",
+    "group": "华语",
+    "id": "thegoddess",
+    "minutes": 73,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/thegoddess/goddess.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/thegoddess/goddess_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/thegoddess/goddess.ogv"
+      }
+    ]
+  },
+  {
+    "title": "宇宙洗衣机",
+    "year": "2015",
+    "genre": "奇幻",
+    "group": "动画",
+    "id": "CosmosLaundromatFirstCycle",
+    "minutes": 12,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29.ogv"
+      }
+    ]
+  },
+  {
+    "title": "钢铁之泪",
+    "year": "2012",
+    "genre": "科幻",
+    "group": "电影",
+    "id": "tearsofsteelblendervfxopenmovie800p",
+    "minutes": 12,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/tearsofsteelblendervfxopenmovie800p/Tears%20of%20Steel%20-%20Blender%20VFX%20Open%20Movie%20800p.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/tearsofsteelblendervfxopenmovie800p/Tears%20of%20Steel%20-%20Blender%20VFX%20Open%20Movie%20800p.ogv"
+      }
+    ]
+  },
+  {
+    "title": "精灵惊魂",
+    "year": "2021",
+    "genre": "冒险",
+    "group": "动画",
+    "id": "sprite-fright",
+    "minutes": 10,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4"
+      }
+    ]
+  },
+  {
+    "title": "铁扇公主",
+    "year": "1941",
+    "genre": "动画",
+    "group": "华语",
+    "id": "princess_iron_fan",
+    "minutes": 73,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/princess_iron_fan/princess_iron_fan.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/princess_iron_fan/princess_iron_fan_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/princess_iron_fan/princess_iron_fan.ogv"
+      }
+    ]
+  },
+  {
+    "title": "夜半歌声",
+    "year": "1937",
+    "genre": "悬疑",
+    "group": "华语",
+    "id": "song_at_midnight",
+    "minutes": 118,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/song_at_midnight/song_at_midnight.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/song_at_midnight/song_at_midnight_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/song_at_midnight/song_at_midnight.ogv"
+      }
+    ]
+  },
+  {
+    "title": "十字街头",
+    "year": "1937",
+    "genre": "爱情",
+    "group": "华语",
+    "id": "shizijietou",
+    "minutes": 105,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/shizijietou/crossroads.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/shizijietou/crossroads_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/shizijietou/crossroads.ogv"
+      }
+    ]
+  },
+  {
+    "title": "风云儿女",
+    "year": "1935",
+    "genre": "剧情",
+    "group": "华语",
+    "id": "childrenoftroubledtimes",
+    "minutes": 89,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/childrenoftroubledtimes/childrenoftroubledtimes.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/childrenoftroubledtimes/childrenoftroubledtimes_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/childrenoftroubledtimes/childrenoftroubledtimes.ogv"
+      }
+    ]
+  },
+  {
+    "title": "大路",
+    "year": "1934",
+    "genre": "剧情",
+    "group": "华语",
+    "id": "the_big_road",
+    "minutes": 104,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/the_big_road/the_big_road.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/the_big_road/the_big_road_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/the_big_road/the_big_road.ogv"
+      }
+    ]
+  },
+  {
+    "title": "白毛女",
+    "year": "1950",
+    "genre": "剧情",
+    "group": "华语",
+    "id": "the_white_haired_girl",
+    "minutes": 106,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/the_white_haired_girl/the_white_haired_girl.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/the_white_haired_girl/the_white_haired_girl_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/the_white_haired_girl/the_white_haired_girl.ogv"
+      }
+    ]
+  },
+  {
+    "title": "都市风光",
+    "year": "1935",
+    "genre": "喜剧",
+    "group": "华语",
+    "id": "ScenesOfCityLife-dushifengguang",
+    "minutes": 92,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/ScenesOfCityLife-dushifengguang/ScenesOfCityLife.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/ScenesOfCityLife-dushifengguang/ScenesOfCityLife_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/ScenesOfCityLife-dushifengguang/ScenesOfCityLife.ogv"
+      }
+    ]
+  },
+  {
+    "title": "女友礼拜五",
+    "year": "1940",
+    "genre": "喜剧",
+    "group": "电影",
+    "id": "his_girl_friday",
+    "minutes": 92,
+    "streams": [
+      {
+        "name": "典藏 · MP4",
+        "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4"
+      },
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/his_girl_friday/his_girl_friday_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/his_girl_friday/his_girl_friday.ogv"
+      }
+    ]
+  },
+  {
+    "title": "将军号",
+    "year": "1926",
+    "genre": "喜剧",
+    "group": "电影",
+    "id": "TheGeneral",
+    "minutes": 67,
+    "streams": [
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/TheGeneral/The_General_512kb.mp4"
+      },
+      {
+        "name": "典藏 · OGV",
+        "url": "https://archive.org/download/TheGeneral/The_General.ogv"
+      }
+    ]
+  },
+  {
+    "title": "大象之梦",
+    "year": "2006",
+    "genre": "科幻",
+    "group": "动画",
+    "id": "ElephantsDream_628",
+    "minutes": 11,
+    "streams": [
+      {
+        "name": "典藏 · 轻量 MP4",
+        "url": "https://archive.org/download/ElephantsDream_628/ElephantsDream_720p_DivXPlus_512kb.mp4"
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'cn.zx.movies'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+    packaging { jniLibs { useLegacyPackaging = true } }
+    defaultConfig {
+        applicationId 'cn.zx.movies'
+        if (project.hasProperty('isolatedPlaybackTest')) applicationIdSuffix '.verification'
+        minSdk 26
+        targetSdk 36
+        versionCode 8
+        versionName '1.7'
+        testInstrumentationRunner 'cn.zx.movies.CatalogChecks'
+        ndk { abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86_64' }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    implementation files('libs/libvlc-all-3.6.5.aar')
+    implementation 'androidx.core:core:1.15.0'
+}
